@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>قائمة الوجبات - مطعم المصري</title>
+    <link rel="stylesheet" href="style/Style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header><h1>قائمة الوجبات</h1></header>
+    <nav><a href="home.html">الرئيسية</a>
+          <a href="AboutUs.html">من نحن</a> 
+          <a href="Meals.html">الوجبات</a></nav>
+
+    <main class="container">
+       <table id="mealsTable" class="styled-table">
+    <thead>
+        <tr><th>الرمز</th><th>الوجبة</th><th>السعر</th><th>إظهار التفاصيل</th><th>اختيار</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>SF-001</td><td>سمك بوري مشوي</td><td>110000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="110000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/سمك.jpg" alt="سمك بوري" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> المصري  <strong>تصنيف الطعام:</strong> مأكولات بحرية</p>
+            <p><strong>المكونات:</strong> 4 سمكات بوري طازجة، أوريغانو، ملح، فلفل أسود.</p>
+            <p><strong>الصلصة:</strong> زيت زيتون، ثوم مفروم، فلفل أحمر، إكليل الجبل، طماطم، وعصير ليمون.</p>
+            <div style="clear:both;"></div> </div></td></tr>
+
+        <tr><td>SF-002</td><td>مشاوي مشكلة</td><td>95000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="95000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/مشاوي.jpg" alt="مشاوي مشكلة" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> شرقي  <strong>تصنيف الطعام:</strong> لحوم</p>
+            <p><strong>المكونات:</strong> كباب، شيش طاووق، ريش غنم، بقدونس.</p>
+            <p><strong>الصلصة:</strong> صوص الثومية، طحينة، دبس رمان، وفلفل حار.</p>
+            <div style="clear:both;"></div>
+        </div></td></tr>
+
+        <tr><td>SF-003</td><td>شاورما عربي</td><td>45000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="45000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/شاورما.jpg" alt="شاورما عربي" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> دمشقي  <strong>تصنيف الطعام:</strong> وجبات سريعة</p>
+            <p><strong>المكونات:</strong> شرائح دجاج مشوية، مخلل، خبز صاج.</p>
+            <p><strong>الصلصة:</strong> كريم الثوم الخاص، دبس فليفلة.</p>
+            <div style="clear:both;"></div>
+        </div></td></tr>
+
+        <tr><td>SF-004</td><td>فتة مقادم</td><td>60000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="60000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/فتة.jpg" alt="فتة مقادم" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> دمشقي  <strong>تصنيف الطعام:</strong> مأكولات شعبية</p>
+            <p><strong>المكونات:</strong> خبز محمص، مرق مقادم، حمص، مكسرات.</p>
+            <p><strong>الصلصة:</strong> سمنة عربية، ثوم، وليمون.</p>
+            <div style="clear:both;"></div>
+        </div></td></tr>
+
+        <tr><td>SF-005</td><td>بروستد دجاج</td><td>80000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="80000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/بروستد.jpg" alt="بروستد دجاج" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> أمريكي  <strong>تصنيف الطعام:</strong> مقليات</p>
+            <p><strong>المكونات:</strong> دجاج مقلي مقرمش، بطاطا مقلية، سلطة كول سلو.</p>
+            <p><strong>الصلصة:</strong> كاتشب، مايونيز، وخردل.</p>
+            <div style="clear:both;"></div>
+        </div></td></tr>
+
+        <tr><td>SF-006</td><td>بيتزا خضار</td><td>55000</td><td><input type="checkbox" class="toggle-details"></td><td><input type="checkbox" class="select-meal" data-price="55000"></td></tr>
+        <tr class="details-row" style="display:none;"><td colspan="5"><div class="details-content">
+            <img src="image/بيتزا.jpg" alt="بيتزا خضار" width="120" style="float:left; margin:10px; border-radius:8px;">
+            <p><strong>المطبخ:</strong> إيطالي  <strong>تصنيف الطعام:</strong> معجنات</p>
+            <p><strong>المكونات:</strong> عجين، جبنة موزاريلا، فلفل، زيتون، فطر.</p>
+            <p><strong>الصلصة:</strong> صلصة طماطم إيطالية بالأعشاب.</p>
+            <div style="clear:both;"></div>
+        </div></td></tr>
+    </tbody>
+</table>
+
+        <button id="nextBtn">متابعة</button>
+
+        <div id="orderForm" style="display:none; margin:20px; padding:20px; background:#333; border-radius:10px;">
+            <h3>بيانات الطلب</h3>
+            <input type="text" id="fullName" placeholder="الاسم الكامل بالانجليزي">
+            <input type="text" id="bankNum" placeholder="رقم الحساب (6 خانات تبدأ ب 0)">
+            <input type="date" id="orderDate">
+            <input type="text" id="mobile" placeholder="رقم الموبايل ">
+            <button id="submitBtn">إرسال</button>
+        </div>
+    </main>
+    <script src="myFunctions.js"></script>
+</body>
+</html>
